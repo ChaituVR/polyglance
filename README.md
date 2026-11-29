@@ -105,4 +105,6 @@ src/
 
 ## What existed before Nov 23
 
-Nothing in this repository. It was started during the hackathon from the structure of the official `minimal` template. Third party code: `@evenrealities/even_hub_sdk`, `@huggingface/transformers` with the Moonshine tiny model, Vite, TypeScript and Vitest.
+Nothing in the app. It was started during the hackathon from the structure of the official `minimal` template. Third party code: `@evenrealities/even_hub_sdk`, `@huggingface/transformers` with the Moonshine tiny model, Vite, TypeScript and Vitest.
+
+The demo video was also made during the hackathon, with Remotion. Its three sound effects and its music come from the generator scripts of my earlier Tab Doctor video. The spoken commands in it are macOS `say` clips, sent through the same on-device speech model the app uses.
