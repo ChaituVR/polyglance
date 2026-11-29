@@ -1,0 +1,24 @@
+{
+  "package_id": "com.chaituvr.polyglance",
+  "edition": "202601",
+  "name": "PolyGlance",
+  "version": "0.1.0",
+  "min_sdk_version": "0.0.16",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "network",
+      "desc": "Reads live Polymarket odds, order books and public wallet positions.",
+      "whitelist": [
+        "https://gamma-api.polymarket.com",
+        "https://clob.polymarket.com",
+        "https://data-api.polymarket.com"
+      ]
+    },
+    {
+      "name": "g2-microphone",
+      "desc": "Hears short spoken orders. Speech is recognised on the phone and audio never leaves it."
+    }
+  ],
+  "supported_languages": ["en"]
+}
