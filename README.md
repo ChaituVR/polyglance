@@ -6,7 +6,7 @@ Built for **Heads Up: Even Realities Hackathon**, track 02 Crypto & DeFi (Polyma
 
 ## Demo
 
-[Watch the demo video](demo/polyglance-demo.mp4). It was recorded in the Even Hub simulator with live Polymarket data.
+[Watch the demo video](https://cdn.jsdelivr.net/gh/ChaituVR/polyglance@42131cd/demo/polyglance-demo.mp4), 72 seconds. It was recorded in the Even Hub simulator with live Polymarket data. The file is `demo/polyglance-demo.mp4`.
 
 <p>
   <img src="docs/market.png" width="32%" alt="Market card with live odds and a 24 hour sparkline">
